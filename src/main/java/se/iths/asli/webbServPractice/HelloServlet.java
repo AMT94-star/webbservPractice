@@ -21,7 +21,7 @@ public class HelloServlet extends HttpServlet {
         //kolla om värdet finns och ta bort / från värdet
         String name = (path != null && path.length() > 1)
                 ? path.substring(1)
-                : "Coding Trial";
+                : "you. There is no path"; // changed from Coding Trial to test
 
         // Skapa thymeleaf context
         Context context = new Context();
